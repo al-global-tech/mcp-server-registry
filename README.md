@@ -145,6 +145,26 @@ npx -y desearch-mcp-server@latest
 
 ---
 
+#### `revenue-scout-mcp`
+Hosted Streamable HTTP server (`https://revenuescout.ai/api/mcp`) that surfaces saved social media leads for signed-in Revenue Scout accounts, with source-post evidence and individually approved Gmail outreach. Connect via OAuth in the client — no API key to paste.
+
+```json
+{
+  "mcpServers": {
+    "revenue-scout": {
+      "type": "http",
+      "url": "https://revenuescout.ai/api/mcp"
+    }
+  }
+}
+```
+
+**Tools:** `rs_read_capabilities`, `rs_read_prospects`, `rs_save_campaign_draft`, `rs_read_campaign_draft`, `rs_review_campaign_launch`, `rs_launch_campaign`, `rs_email_recipient_suppress`.
+
+Client configs and the shared skill: https://github.com/akii-technologies/revenue-scout-plugins
+
+---
+
 ### 💬 Messaging
 
 #### `slack-mcp`
@@ -318,6 +338,27 @@ Issue tracking, sprint management, Agile boards.
 
 ---
 
+### 🎨 Creative & Media
+
+#### `imagera-mcp`
+Hosted media generation server (`https://mcp.imagera.ai/mcp`, Streamable HTTP, OAuth sign-in, no API key) for images, video, voice, music and 3D. Every run states its credit cost first; `estimate_cost` quotes a request for free.
+
+```json
+{
+  "mcpServers": {
+    "imagera": {
+      "url": "https://mcp.imagera.ai/mcp"
+    }
+  }
+}
+```
+
+**Tools:** `generate_image`, `edit_image`, `upscale_image`, `generate_video`, `animate_image`, `generate_3d_model`, `generate_voice`, `generate_music`, `estimate_cost`, `check_credits` (plus 20+ more media and model tools).
+
+Client configs and 37 agent skills: https://github.com/alexadams6ix/imagera-skills
+
+---
+
 ## MCP Server by Use Case
 
 ### For Bounty Hunters
@@ -462,8 +503,8 @@ if __name__ == "__main__":
 |--------|-------|
 | Official Anthropic servers | 8 |
 | Community servers (npm) | 200+ |
-| Servers in this registry | 30 |
-| Categories covered | 9 |
+| Servers in this registry | 32 |
+| Categories covered | 10 |
 
 ---
 
