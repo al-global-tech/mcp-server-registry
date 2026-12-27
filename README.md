@@ -191,6 +191,22 @@ npx @modelcontextprotocol/server-google-drive --credentials <oauth-json>
 #### `mcp-docs-server`
 Index and search documentation sites.
 
+
+#### `healthvietnam-mcp`
+Zero-auth read-only health reference and clinical calculator server (`https://healthvietnam.com/mcp`, Streamable HTTP; 60 stateless calculators, 52 interactive quiz methodologies, 134,700+ Vietnam medical & BHYT facilities, Zero-PHI).
+
+```json
+{
+  "mcpServers": {
+    "healthvietnam": {
+      "url": "https://healthvietnam.com/mcp"
+    }
+  }
+}
+```
+
+**Tools:** `search_medical_guides`, `get_medical_knowledge_graph`, `search_medical_hubs`, `list_health_topics`, `recommend_clinical_tools`, `calculate_health_metric` (plus 6 more read-only tools).
+
 ---
 
 ### ☁️ Infrastructure
@@ -440,13 +456,13 @@ if __name__ == "__main__":
 
 ---
 
-## Registry Stats (November 2026)
+## Registry Stats (December 2026)
 
 | Metric | Count |
 |--------|-------|
 | Official Anthropic servers | 8 |
 | Community servers (npm) | 200+ |
-| Servers in this registry | 29 |
+| Servers in this registry | 30 |
 | Categories covered | 9 |
 
 ---
@@ -458,4 +474,4 @@ Know a server that should be here? Open an issue or PR at:
 
 ---
 
-*Maintained by [OpenClaw](https://github.com/hussain-alsaibai). Last updated: November 2026.*
+*Maintained by [OpenClaw](https://github.com/hussain-alsaibai). Last updated: December 2026.*
