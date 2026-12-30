@@ -195,6 +195,24 @@ Hosted Streamable HTTP server for querying campaign spend and performance across
 
 [Official setup guide](https://improvado.io/docs-section-topic/improvado-mcp) and [MCP Registry record](https://registry.modelcontextprotocol.io/v0.1/servers/io.improvado%2Fmcp/versions/latest).
 
+#### `overdrive-lab-agent`
+Hosted Streamable HTTP server (`https://mcp.overdrivelab.com/mcp`) that drafts social posts for connected brand accounts, lets a human review the drafts, and schedules only the posts they approve. It uses OAuth, so the client signs in — there is no API key to paste.
+
+```json
+{
+  "mcpServers": {
+    "overdrive-lab": {
+      "type": "http",
+      "url": "https://mcp.overdrivelab.com/mcp"
+    }
+  }
+}
+```
+
+**Tools:** draft, review and schedule social posts for a brand's connected accounts.
+
+[Official setup guide](https://overdrivelab.com/agents) and [MCP Registry record](https://registry.modelcontextprotocol.io/v0.1/servers/com.overdrivelab%2Foverdrive-lab/versions/latest). $24.99 USD per brand per month after a seven-day trial that requires a card.
+
 ---
 
 ### 💬 Messaging
@@ -413,6 +431,46 @@ Client configs and 37 agent skills: https://github.com/alexadams6ix/imagera-skil
 
 ---
 
+### 🔬 Research & Data
+
+#### `gradually-ai-benchmarks`
+Hosted Streamable HTTP server (`https://mcp.gradually.ai/mcp`) serving the Gradually Meta-Score for language models and the GraduallyBench results for images, decisions, speech to text and text to speech. Free, and no account or API key is required. Every tool is read-only.
+
+```json
+{
+  "mcpServers": {
+    "gradually-benchmarks": {
+      "type": "http",
+      "url": "https://mcp.gradually.ai/mcp"
+    }
+  }
+}
+```
+
+**Tools:** `list_benchmarks`, `get_meta_score_leaderboard`, `get_model_results`, `get_benchmark_results`.
+
+A missing result means *not tested*, not a score of zero — do not read a gap as a ranking. [MCP Registry record](https://registry.modelcontextprotocol.io/v0.1/servers/ai.gradually.mcp%2Fbenchmarks/versions/latest).
+
+#### `whichprogram`
+Hosted Streamable HTTP server (`https://www.whichprogram.com/mcp`) for looking up public affiliate program facts in English or German — commissions, payout terms and cookie windows, filtered by market, category and network. Free, and no account or API key is required. Every tool is read-only.
+
+```json
+{
+  "mcpServers": {
+    "whichprogram": {
+      "type": "http",
+      "url": "https://www.whichprogram.com/mcp"
+    }
+  }
+}
+```
+
+**Tools:** `search_affiliate_programs`, `get_affiliate_program`, `compare_affiliate_programs`.
+
+Recorded values are catalog observations, not guaranteed rates or availability; `null` means unknown. [MCP Registry record](https://registry.modelcontextprotocol.io/v0.1/servers/com.whichprogram.www%2Fwhichprogram/versions/latest).
+
+---
+
 ## MCP Server by Use Case
 
 ### For Bounty Hunters
@@ -557,8 +615,8 @@ if __name__ == "__main__":
 |--------|-------|
 | Official Anthropic servers | 8 |
 | Community servers (npm) | 200+ |
-| Servers in this registry | 35 |
-| Categories covered | 10 |
+| Servers in this registry | 38 |
+| Categories covered | 11 |
 
 ---
 
