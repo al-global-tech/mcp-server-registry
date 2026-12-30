@@ -506,6 +506,8 @@ Required:  fetch-mcp            → web scraping
 Optional:  notion-mcp           → save notes
            google-drive-mcp     → reference docs
            chromadb-mcp         → vector search over papers
+           gradually-ai-benchmarks → LLM and image benchmark scores
+           whichprogram         → affiliate program facts
 ```
 
 ---
