@@ -557,7 +557,7 @@ if __name__ == "__main__":
 |--------|-------|
 | Official Anthropic servers | 8 |
 | Community servers (npm) | 200+ |
-| Servers in this registry | 34 |
+| Servers in this registry | 35 |
 | Categories covered | 10 |
 
 ---
